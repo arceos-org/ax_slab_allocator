@@ -14,3 +14,18 @@ keywords = ["slab", "allocator", "no_std", "heap", "kernel"]
 
 [dependencies]
 buddy_system_allocator = { version = "0.12", default-features = false }
+
+[dev-dependencies]
+criterion = { version = "0.8", features = ["html_reports"] }
+
+[[bench]]
+name = "micro"
+harness = false
+
+[[bench]]
+name = "workloads"
+harness = false
+
+[[bench]]
+name = "report"
+harness = false
