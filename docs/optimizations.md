@@ -1,6 +1,6 @@
 # ax_slab_allocator 优化日志
 
-本文档按时间顺序记录 `ax_slab_allocator` 的性能优化与修复变更，包含问题根源、实现内容与基准测试前后对比数据。最新完整架构说明与基准快照请分别参阅 [architecture.md](architecture.md) 与 [benchmark.md](benchmark.md)。
+本文档按时间顺序记录 `ax_slab_allocator` 的性能优化与修复变更，包含问题根源、实现内容与基准测试前后对比数据。最新完整架构说明、基准快照与 ArceOS 完整 OS 集成测试请分别参阅 [architecture.md](architecture.md)、[benchmark.md](benchmark.md) 与 [arceos-integration-test.md](arceos-integration-test.md)。
 
 ---
 

@@ -58,6 +58,7 @@ fn main() {
 - **架构原理、统计模型与已知问题/隐患分析**：请参阅 [docs/architecture.md](docs/architecture.md)。
 - **性能测试基准（Criterion 与尾延迟/碎片报告）**：请参阅 [docs/benchmark.md](docs/benchmark.md)。
 - **优化日志与前后对比数据**：请参阅 [docs/optimizations.md](docs/optimizations.md)。
+- **ArceOS 完整 OS 集成测试（QEMU 复现与前后对比）**：请参阅 [docs/arceos-integration-test.md](docs/arceos-integration-test.md)。
 - **API 文档**：可访问 [docs.rs/ax_slab_allocator](https://docs.rs/ax_slab_allocator) 或在本地构建：
 
 ```bash
